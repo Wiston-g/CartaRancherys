@@ -382,24 +382,24 @@ export const products = {
       name: "DIA FELIZ 2 HAMBURGUESA ",
       descripcion:
         "2 hamburguesas de carne de res de 140 gr, pan bimbo , queso, jamón, cebolla, papas cabello de angel y exclusivas salsas de la casa.",
-      precio: "$ 26.0",
-      precioNum: 26000,
+      precio: "$ 28.0",
+      precioNum: 28000,
     },
     {
       indice: "dospr",
       name: "DIA FELIZ 2 PERROS MEDIANOS",
       descripcion:
         "2 perros con salchicha tipo ranchera americana de 80 gr, pan bimbo, cebolla, queso, papas cabello de angel y exclusivas salsas de la casa",
-      precio: "$ 23.0",
-      precioNum: 23000,
+      precio: "$ 25.0",
+      precioNum: 25000,
     },
     {
       indice: "trespr",
       name: "DIA FELIZ PERRO Y HAMBURGUESA",
       descripcion:
         "Hamburguesa carne de res 140 gr, pan bimbo , cebolla, queso, jamón, papas cabello de angel y exclusivas salsa de la casa Perro mediano salchicha tipo ranchera americana de 80 gr, pan bimbo, cebolla, queso, papas cabello de angel y exclusivas salsa de la casa.",
-      precio: "$ 24.5",
-      precioNum: 24500,
+      precio: "$ 26.5",
+      precioNum: 26500,
     },
   ],
   adiccionales: [
