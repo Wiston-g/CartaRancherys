@@ -142,14 +142,14 @@ export const products = {
       precio: "$ 22.9",
       precioNum: 22900,
     },
-    {
-      indice: "seis",
-      name: "MEGA SUPER",
-      descripcion:
-        "Carne de 140 gr. pan bimbo , chorizo campesino 100gr, doble queso, doble jamón, vegetales frescos, papas cabello de angel y exclusivas salsa de la casa.",
-      precio: "$ 23.9",
-      precioNum: 23900,
-    },
+    // {
+    //   indice: "seis",
+    //   name: "MEGA SUPER",
+    //   descripcion:
+    //     "Carne de 140 gr. pan bimbo , chorizo campesino 100gr, doble queso, doble jamón, vegetales frescos, papas cabello de angel y exclusivas salsa de la casa.",
+    //   precio: "$ 23.9",
+    //   precioNum: 23900,
+    // },
     {
       indice: "siete",
       name: "MEGA POLLO",
@@ -190,46 +190,46 @@ export const products = {
       precio: "$ 25.9",
       precioNum: 25900,
     },
-    {
-      indice: "doce",
-      name: "MAXI CERDO SUPER",
-      descripcion:
-        "Pernil de cerdo de 150 gr, carne 140gr, pan bimbo , doble queso,doble jamón, vegetales frescos, papas cabello de angel y exclusivas salsas de la casa.",
-      precio: "$ 27.9",
-      precioNum: 27900,
-    },
-    {
-      indice: "trece",
-      name: "MAXI POLLO SUPER",
-      descripcion:
-        "Pollo de 180 gr, carne 140 gr, pan bimbo , doble queso,doble jamón, vegetales frescos, papas cabello de angel y exclusivas salsas de la casa						",
-      precio: "$ 27.9",
-      precioNum: 27900,
-    },
-    {
-      indice: "catorce",
-      name: "MAXI POLLO CERDO",
-      descripcion:
-        "Pollo de 180 gr, cerdo 150 gr, pan bimbo , doble queso,doble jamón, vegetales frescos, papas cabello de angel y exclusivas salsas de la casa.",
-      precio: "$ 27.9",
-      precioNum: 27900,
-    },
-    {
-      indice: "pollopolH",
-      name: "MAXI POLLO POLLO",
-      descripcion:
-        "Doble Pollo de 180 gr, pan bimbo , doble queso, doble jamón, vegetales frescos, papas cabello de angel y exclusivas salsas de la casa.",
-      precio: "$ 27.9",
-      precioNum: 27900,
-    },
-    {
-      indice: "quince",
-      name: "MAXI SUPER",
-      descripcion:
-        "Doble carne 140 gr, pan bimbo, doble queso,doble jamón, vegetales frescos, papas cabello de angel y exclusivas salsas de la casa.",
-      precio: "$ 27.9",
-      precioNum: 27900,
-    },
+    // {
+    //   indice: "doce",
+    //   name: "MAXI CERDO SUPER",
+    //   descripcion:
+    //     "Pernil de cerdo de 150 gr, carne 140gr, pan bimbo , doble queso,doble jamón, vegetales frescos, papas cabello de angel y exclusivas salsas de la casa.",
+    //   precio: "$ 27.9",
+    //   precioNum: 27900,
+    // },
+    // {
+    //   indice: "trece",
+    //   name: "MAXI POLLO SUPER",
+    //   descripcion:
+    //     "Pollo de 180 gr, carne 140 gr, pan bimbo , doble queso,doble jamón, vegetales frescos, papas cabello de angel y exclusivas salsas de la casa						",
+    //   precio: "$ 27.9",
+    //   precioNum: 27900,
+    // },
+    // {
+    //   indice: "catorce",
+    //   name: "MAXI POLLO CERDO",
+    //   descripcion:
+    //     "Pollo de 180 gr, cerdo 150 gr, pan bimbo , doble queso,doble jamón, vegetales frescos, papas cabello de angel y exclusivas salsas de la casa.",
+    //   precio: "$ 27.9",
+    //   precioNum: 27900,
+    // },
+    // {
+    //   indice: "pollopolH",
+    //   name: "MAXI POLLO POLLO",
+    //   descripcion:
+    //     "Doble Pollo de 180 gr, pan bimbo , doble queso, doble jamón, vegetales frescos, papas cabello de angel y exclusivas salsas de la casa.",
+    //   precio: "$ 27.9",
+    //   precioNum: 27900,
+    // },
+    // {
+    //   indice: "quince",
+    //   name: "MAXI SUPER",
+    //   descripcion:
+    //     "Doble carne 140 gr, pan bimbo, doble queso,doble jamón, vegetales frescos, papas cabello de angel y exclusivas salsas de la casa.",
+    //   precio: "$ 27.9",
+    //   precioNum: 27900,
+    // },
     {
       indice: "dieciseis",
       name: "MAXI MEGA",
@@ -238,14 +238,14 @@ export const products = {
       precio: "$ 31.9",
       precioNum: 31900,
     },
-    {
-      indice: "diecisiete",
-      name: "MAXI MEGA CERDO",
-      descripcion:
-        "Cerdo 150 gr, Carne 140 gr, Chorizo Campesino de 100 gr, pan bimbo, doble queso,doble jamón, vegetales frescos, papas cabello de angel y exclusivas salsas de la casa.",
-      precio: "$ 32.9",
-      precioNum: 32900,
-    },
+    // {
+    //   indice: "diecisiete",
+    //   name: "MAXI MEGA CERDO",
+    //   descripcion:
+    //     "Cerdo 150 gr, Carne 140 gr, Chorizo Campesino de 100 gr, pan bimbo, doble queso,doble jamón, vegetales frescos, papas cabello de angel y exclusivas salsas de la casa.",
+    //   precio: "$ 32.9",
+    //   precioNum: 32900,
+    // },
     {
       indice: "dieciocho",
       name: "MAXI MEGA POLLO",
@@ -254,30 +254,30 @@ export const products = {
       precio: "$ 32.9",
       precioNum: 32900,
     },
-    {
-      indice: "diecinueve",
-      name: "MAXI MEGA CERDO SUPER",
-      descripcion:
-        "Cerdo 150 gr. Carne 140 gr, Chorizo Campesino de 100 gr, pan bimbo, doble queso,doble jamón, vegetales frescos, papas cabello de angel y exclusivas salsas de la casa.",
-      precio: "$ 34.9",
-      precioNum: 34900,
-    },
-    {
-      indice: "veinte",
-      name: "MAXI MEGA POLLO SUPER",
-      descripcion:
-        "Pollo de 180 gr, Carne 140 gr, Chorizo campesino de 100 gr, pan bimbo, doble queso, doble jamón, vegetales frescos, papas cabello de angel y exclusivas salsas de la casa.",
-      precio: "$ 34.9",
-      precioNum: 34900,
-    },
-    {
-      indice: "veintiunuo",
-      name: "MAXI MEGA SUPER",
-      descripcion:
-        "Doble carne 140 gr, chorizo campesino 100 gr, pan bimbo, doble queso,doble jamón, vegetales frescos, papas cabello de angel y exclusivas salsas de la casa.",
-      precio: "$ 35.9",
-      precioNum: 35900,
-    },
+    // {
+    //   indice: "diecinueve",
+    //   name: "MAXI MEGA CERDO SUPER",
+    //   descripcion:
+    //     "Cerdo 150 gr. Carne 140 gr, Chorizo Campesino de 100 gr, pan bimbo, doble queso,doble jamón, vegetales frescos, papas cabello de angel y exclusivas salsas de la casa.",
+    //   precio: "$ 34.9",
+    //   precioNum: 34900,
+    // },
+    // {
+    //   indice: "veinte",
+    //   name: "MAXI MEGA POLLO SUPER",
+    //   descripcion:
+    //     "Pollo de 180 gr, Carne 140 gr, Chorizo campesino de 100 gr, pan bimbo, doble queso, doble jamón, vegetales frescos, papas cabello de angel y exclusivas salsas de la casa.",
+    //   precio: "$ 34.9",
+    //   precioNum: 34900,
+    // },
+    // {
+    //   indice: "veintiunuo",
+    //   name: "MAXI MEGA SUPER",
+    //   descripcion:
+    //     "Doble carne 140 gr, chorizo campesino 100 gr, pan bimbo, doble queso,doble jamón, vegetales frescos, papas cabello de angel y exclusivas salsas de la casa.",
+    //   precio: "$ 35.9",
+    //   precioNum: 35900,
+    // },
     {
       indice: "veintidos",
       name: "TRIFASICA",
@@ -285,6 +285,14 @@ export const products = {
         "Carne de 140 gr,cerdo 150 gr. Pollo 180 gr, Chorizo Campesino de 100 gr, doble tocineta ahumada pan bimbo, doble queso,doble jamón, vegetales frescos, papas cabello de angel y exclusivas salsas de la casa.",
       precio: "$ 39.9",
       precioNum: 39900,
+    },
+    {
+      indice: "veintitres",
+      name: "TRIFASICA",
+      descripcion:
+        "Carne de 140 gr,cerdo 150 gr. Pollo 180 gr, doble tocineta ahumada pan bimbo, doble queso,doble jamón, vegetales frescos, papas cabello de angel y exclusivas salsas de la casa.",
+      precio: "$ 41.9",
+      precioNum: 341900,
     },
   ],
   perros: [
@@ -382,24 +390,24 @@ export const products = {
       name: "DIA FELIZ 2 HAMBURGUESA ",
       descripcion:
         "2 hamburguesas de carne de res de 140 gr, pan bimbo , queso, jamón, cebolla, papas cabello de angel y exclusivas salsas de la casa.",
-      precio: "$ 28.0",
-      precioNum: 28000,
+      precio: "$ 26.0",
+      precioNum: 26000,
     },
     {
       indice: "dospr",
       name: "DIA FELIZ 2 PERROS MEDIANOS",
       descripcion:
         "2 perros con salchicha tipo ranchera americana de 80 gr, pan bimbo, cebolla, queso, papas cabello de angel y exclusivas salsas de la casa",
-      precio: "$ 25.0",
-      precioNum: 25000,
+      precio: "$ 23.0",
+      precioNum: 23000,
     },
     {
       indice: "trespr",
       name: "DIA FELIZ PERRO Y HAMBURGUESA",
       descripcion:
         "Hamburguesa carne de res 140 gr, pan bimbo , cebolla, queso, jamón, papas cabello de angel y exclusivas salsa de la casa Perro mediano salchicha tipo ranchera americana de 80 gr, pan bimbo, cebolla, queso, papas cabello de angel y exclusivas salsa de la casa.",
-      precio: "$ 26.5",
-      precioNum: 26500,
+      precio: "$ 24.5",
+      precioNum: 24500,
     },
   ],
   adiccionales: [
