@@ -73,8 +73,8 @@ export const products = {
       name: "SALCHIPAPA RAFITA CRISPY <br> Personal",
       descripcion:
         "Lomitos de pollo apanado crispy, 170gr de papa en cascos, 100gr de salchicha tipo ranchera, huevo cocinado, 2 Lonchas de Queso y exclusivas salsas de la casa.",
-      precio: "$ 36.9",
-      precioNum: 36900,
+      precio: "$ 21.9",
+      precioNum: 21900,
     },
     {
       indice: "dossCrispy",
@@ -578,13 +578,13 @@ export const products = {
     //   precio: "$ 4.9",
     //   precioNum: 4900,
     // },
-    // {
-    //   indice: "aguilaLi",
-    //   name: "AGUILA LIGTH <br> LITRO",
-    //   descripcion: "AGUILA LIGTH LITRO",
-    //   precio: "$ 8.9",
-    //   precioNum: 8900,
-    // },
+    {
+      indice: "aguilaLi",
+      name: "AGUILA LIGTH <br> LITRO",
+      descripcion: "AGUILA LIGTH LITRO",
+      precio: "$ 9.9",
+      precioNum: 9900,
+    },
     // {
     //   indice: "diezb",
     //   name: "REDBULL",
