@@ -345,24 +345,24 @@ export const products = {
       name: "BURRITO DE CERDO",
       descripcion:
         "Chuleticas de cerdo 200 gr, triple queso,papas cabello de angel vegetales frescos y exclusivas salsas de la casa, todo embuelto en una deliciosa tortilla bimbo",
-      precio: "$ 20.9",
-      precioNum: 20900,
+      precio: "$ 21.9",
+      precioNum: 21900,
     },
     {
       indice: "dosbu",
       name: "BURRITO DE ATUN",
       descripcion:
         "atun 110 gr, doble queso, papas cabello de angel vegetales frescos y exclusivas salsas de la casa, todo embuelto en una deliciosa tortilla bimbo",
-      precio: "$ 20.9",
-      precioNum: 20900,
+      precio: "$ 21.9",
+      precioNum: 21900,
     },
     {
       indice: "tresbu",
       name: "BURRITO DE POLLO",
       descripcion:
         "6 lomitos de pollo apanado, doble queso, papas cabello de angel vegetales frescos y exclusivas salsas de la casa, todo embuelto en una deliciosa tortilla bimbo",
-      precio: "$ 20.9",
-      precioNum: 20900,
+      precio: "$ 21.9",
+      precioNum: 21900,
     },
   ],
   pinchos: [
