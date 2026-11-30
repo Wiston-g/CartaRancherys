@@ -288,7 +288,7 @@ export const products = {
     },
     {
       indice: "veintitres",
-      name: "TRIFASICA",
+      name: "MEGA TRIFASICA",
       descripcion:
         "Carne de 140 gr,cerdo 150 gr. Pollo 180 gr, doble tocineta ahumada pan bimbo, doble queso,doble jamón, vegetales frescos, papas cabello de angel y exclusivas salsas de la casa.",
       precio: "$ 41.9",
