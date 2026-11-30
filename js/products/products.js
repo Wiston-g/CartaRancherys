@@ -238,14 +238,14 @@ export const products = {
       precio: "$ 31.9",
       precioNum: 31900,
     },
-    // {
-    //   indice: "diecisiete",
-    //   name: "MAXI MEGA CERDO",
-    //   descripcion:
-    //     "Cerdo 150 gr, Carne 140 gr, Chorizo Campesino de 100 gr, pan bimbo, doble queso,doble jamón, vegetales frescos, papas cabello de angel y exclusivas salsas de la casa.",
-    //   precio: "$ 32.9",
-    //   precioNum: 32900,
-    // },
+    {
+      indice: "diecisiete",
+      name: "MAXI MEGA CERDO",
+      descripcion:
+        "Cerdo 150 gr, Carne 140 gr, Chorizo Campesino de 100 gr, pan bimbo, doble queso,doble jamón, vegetales frescos, papas cabello de angel y exclusivas salsas de la casa.",
+      precio: "$ 32.9",
+      precioNum: 32900,
+    },
     {
       indice: "dieciocho",
       name: "MAXI MEGA POLLO",
